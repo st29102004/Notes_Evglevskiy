@@ -1,0 +1,6 @@
+\\collegeserver\учебные кабинеты\Кабинет 36\ИС-32 Управление проектами\Для работ\Команда 1\Restoran\Restoran\obj\Debug\net8.0-windows\Restoran.csproj.AssemblyReference.cache
+\\collegeserver\учебные кабинеты\Кабинет 36\ИС-32 Управление проектами\Для работ\Команда 1\Restoran\Restoran\obj\Debug\net8.0-windows\MainWindow.g.cs
+\\collegeserver\учебные кабинеты\Кабинет 36\ИС-32 Управление проектами\Для работ\Команда 1\Restoran\Restoran\obj\Debug\net8.0-windows\Pages\AuthPage.g.cs
+\\collegeserver\учебные кабинеты\Кабинет 36\ИС-32 Управление проектами\Для работ\Команда 1\Restoran\Restoran\obj\Debug\net8.0-windows\App.g.cs
+\\collegeserver\учебные кабинеты\Кабинет 36\ИС-32 Управление проектами\Для работ\Команда 1\Restoran\Restoran\obj\Debug\net8.0-windows\Restoran_MarkupCompile.cache
+\\collegeserver\учебные кабинеты\Кабинет 36\ИС-32 Управление проектами\Для работ\Команда 1\Restoran\Restoran\obj\Debug\net8.0-windows\Restoran_MarkupCompile.lref

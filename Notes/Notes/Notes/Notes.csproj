@@ -6,6 +6,26 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Content Include="Restoran\.vs\Restoran\v17\DocumentLayout.backup.json" />
+    <Content Include="Restoran\.vs\Restoran\v17\DocumentLayout.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Restoran\.vs\ProjectEvaluation\restoran.metadata.v9.bin" />
+    <None Include="Restoran\.vs\ProjectEvaluation\restoran.projects.v9.bin" />
+    <None Include="Restoran\.vs\ProjectEvaluation\restoran.strings.v9.bin" />
+    <None Include="Restoran\.vs\Restoran\DesignTimeBuild\.dtbcache.v2" />
+    <None Include="Restoran\.vs\Restoran\FileContentIndex\0350edc7-b73c-4252-87c9-3a3aa5b043bc.vsidx" />
+    <None Include="Restoran\.vs\Restoran\FileContentIndex\6fd8c53e-c416-412f-9848-e8501935c856.vsidx" />
+    <None Include="Restoran\.vs\Restoran\FileContentIndex\933a5c1f-c876-4e78-a1eb-c55a66159d4a.vsidx" />
+    <None Include="Restoran\.vs\Restoran\FileContentIndex\9b04aebd-1b7d-4835-8cbe-8847da7d8deb.vsidx" />
+    <None Include="Restoran\.vs\Restoran\v17\.futdcache.v2" />
+    <None Include="Restoran\Restoran.sln" />
+    <None Include="Restoran\Restoran\Restoran.csproj" />
+    <None Include="Restoran\Restoran\Restoran.csproj.user" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Xamarin.Forms" Version="5.0.0.2012" />  
     <PackageReference Include="Xamarin.Essentials" Version="1.6.1" />
   </ItemGroup>
@@ -17,5 +37,12 @@
     <EmbeddedResource Update="Views\NotesPage.xaml">
       <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
     </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Restoran\Restoran\bin\Debug\net8.0-windows\" />
+    <Folder Include="Restoran\Restoran\Model\" />
+    <Folder Include="Restoran\Restoran\obj\Debug\net8.0-windows\refint\" />
+    <Folder Include="Restoran\Restoran\obj\Debug\net8.0-windows\ref\" />
   </ItemGroup>
 </Project>
