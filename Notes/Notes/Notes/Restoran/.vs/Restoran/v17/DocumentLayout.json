@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\\u0418\u0421-32 \u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u043E\u0435\u043A\u0442\u0430\u043C\u0438\\\u0414\u043B\u044F \u0440\u0430\u0431\u043E\u0442\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430 1\\Restoran\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56241F62-7ECB-4CC3-AB55-C5B56CD94F1D}|Restoran\\Restoran.csproj|\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u043A\u0430\u0431\u0438\u043D\u0435\u0442 36\\\u0438\u0441-32 \u0443\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u043E\u0435\u043A\u0442\u0430\u043C\u0438\\\u0434\u043B\u044F \u0440\u0430\u0431\u043E\u0442\\\u043A\u043E\u043C\u0430\u043D\u0434\u0430 1\\restoran\\restoran\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56241F62-7ECB-4CC3-AB55-C5B56CD94F1D}|Restoran\\Restoran.csproj|\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u043A\u0430\u0431\u0438\u043D\u0435\u0442 36\\\u0438\u0441-32 \u0443\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u043E\u0435\u043A\u0442\u0430\u043C\u0438\\\u0434\u043B\u044F \u0440\u0430\u0431\u043E\u0442\\\u043A\u043E\u043C\u0430\u043D\u0434\u0430 1\\restoran\\restoran\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\\u0418\u0421-32 \u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u043E\u0435\u043A\u0442\u0430\u043C\u0438\\\u0414\u043B\u044F \u0440\u0430\u0431\u043E\u0442\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430 1\\Restoran\\Restoran\\App.xaml",
+              "RelativeDocumentMoniker": "Restoran\\App.xaml",
+              "ToolTip": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\\u0418\u0421-32 \u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u043E\u0435\u043A\u0442\u0430\u043C\u0438\\\u0414\u043B\u044F \u0440\u0430\u0431\u043E\u0442\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430 1\\Restoran\\Restoran\\App.xaml",
+              "RelativeToolTip": "Restoran\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T11:26:18.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthPage.xaml",
+              "DocumentMoniker": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\\u0418\u0421-32 \u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u043E\u0435\u043A\u0442\u0430\u043C\u0438\\\u0414\u043B\u044F \u0440\u0430\u0431\u043E\u0442\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430 1\\Restoran\\Restoran\\Pages\\AuthPage.xaml",
+              "RelativeDocumentMoniker": "Restoran\\Pages\\AuthPage.xaml",
+              "ToolTip": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\\u0418\u0421-32 \u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u043E\u0435\u043A\u0442\u0430\u043C\u0438\\\u0414\u043B\u044F \u0440\u0430\u0431\u043E\u0442\\\u041A\u043E\u043C\u0430\u043D\u0434\u0430 1\\Restoran\\Restoran\\Pages\\AuthPage.xaml",
+              "RelativeToolTip": "Restoran\\Pages\\AuthPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T11:09:37.324Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
